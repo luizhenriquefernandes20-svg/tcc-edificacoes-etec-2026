@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=10" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%97%EF%B8%8F%3C/text%3E%3C/svg%3E" />
   <link rel="canonical" href="https://tcc-edificacoes-etec-2026.vercel.app/" />
   <link rel="alternate" type="application/rss+xml" title="Diário de obra · TCC Edificações 2026" href="/rss.xml" />
@@ -44,7 +44,7 @@
     "creator": [
       { "@type": "Person", "name": "Ana Cristina Fernandes Pereira" },
       { "@type": "Person", "name": "Andressa dos Santos Rodrigues" },
-      { "@type": "Person", "name": "Cesar" },
+      { "@type": "Person", "name": "Cesar Daniel Martins" },
       { "@type": "Person", "name": "Emerson Luis Gonçalves" },
       { "@type": "Person", "name": "Hadassa Francini Ferreira da Silva" },
       { "@type": "Person", "name": "Ivaneide Pereira Sobreira" },
@@ -59,7 +59,11 @@
       { "@type": "Person", "name": "Thiago Nicolas Szoke" },
       { "@type": "Person", "name": "Walmir Cruz" }
     ],
-    "contributor": { "@type": "Person", "name": "Prof. Radian Vega", "roleName": "Orientador" },
+    "contributor": [
+      { "@type": "Person", "name": "Prof. Radian Vega", "roleName": "Orientador" },
+      { "@type": "Person", "name": "Prof. Marcus Trippe", "roleName": "Orientação" },
+      { "@type": "Person", "name": "Prof. Neide Araújo", "roleName": "Orientação" }
+    ],
     "sourceOrganization": {
       "@type": "EducationalOrganization",
       "name": "ETEC Vasco Antônio Venchiarutti",
@@ -84,6 +88,7 @@
           <span></span><span></span><span></span>
         </button>
         <ul class="menu" id="menu">
+          <li><a href="#videos">Vídeos</a></li>
           <li><a href="#projeto">Projeto</a></li>
           <li><a href="#arvores">Árvores</a></li>
           <li><a href="#tecnico">Técnico</a></li>
@@ -136,7 +141,7 @@
         </div>
 
         <figure class="hero-band-photo" data-hero3d
-                data-model="assets/model/espaco-gourmet-pergolado.glb?v=3"
+                data-model="assets/model/espaco-gourmet-pergolado.glb?v=5"
                 data-poster="assets/img/projeto/projeto-x-04.jpg">
           <picture><source srcset="assets/img/projeto/projeto-x-04.webp" type="image/webp"/><img src="assets/img/projeto/projeto-x-04.jpg" alt="Maquete eletrônica do espaço de convivência: pergolado com trepadeiras, área coberta e churrasqueira" /></picture>
           <figcaption>
@@ -147,9 +152,33 @@
 
         <div class="hero-cta">
           <a href="#projeto" class="btn btn-primary">Conhecer o projeto</a>
-          <a href="#galeria" class="btn btn-ghost">Ver a obra</a>
+          <a href="#videos" class="btn btn-ghost">Ver a obra em vídeo</a>
           <a href="#cronograma" class="hero-cta-link">Cronograma físico</a>
           <a href="banca.html" class="hero-cta-link">Para a banca ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VÍDEOS EM DESTAQUE -->
+    <section id="videos" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Em vídeo</span>
+          <h2>A obra contada pela turma</h2>
+          <p>
+            Dois vídeos editados pela turma com os registros da obra, do canteiro ao
+            espaço concluído.
+          </p>
+        </div>
+        <div class="videos-destaque">
+          <figure>
+            <video src="assets/video/tcc-video-1.mp4" poster="assets/video/tcc-video-1.jpg" controls playsinline preload="none" title="Vídeo do TCC, parte 1"></video>
+            <figcaption><span>01</span> Parte 1 · 10 min</figcaption>
+          </figure>
+          <figure>
+            <video src="assets/video/tcc-video-2.mp4" poster="assets/video/tcc-video-2.jpg" controls playsinline preload="none" title="Vídeo do TCC, parte 2"></video>
+            <figcaption><span>02</span> Parte 2 · 12 min</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -157,26 +186,18 @@
     <!-- O PROJETO -->
     <section id="projeto" class="section">
       <div class="container">
-        <!--
-          TODO · MANIFESTO — texto de referência (a reescrever pela turma).
-          Voz atual foi rascunhada pra dar tom editorial ao bloco; substituir por
-          um parágrafo escrito coletivamente pela turma 3º L antes da apresentação.
-          Sugestão: 3-5 frases sobre a motivação real do grupo (por que essa obra,
-          o que aprenderam ao escolher esse tema, o que muda no pátio).
-        -->
+        <!-- MANIFESTO — trecho literal da conclusão do Relatório técnico da turma (assets/docs/relatorio-tecnico-area-gourmet.pdf). -->
         <figure class="manifesto">
           <blockquote>
             <p>
-              A turma escolheu um tema que <em>não terminasse na prancheta</em>. Em vez de
-              projetar algo hipotético, projetamos e construímos uma área de convivência que
-              a escola vai continuar usando depois que a gente sair. O terreno debaixo das
-              árvores estava ocioso — e executar ali, de verdade, obriga a aplicar o que
-              se aprende em sala.
+              A construção da área de convivência com churrasqueira proporcionou aos alunos
+              do curso Técnico em Edificações a oportunidade de vivenciar, <em>na prática</em>,
+              todas as etapas de uma obra, desde o planejamento até a conclusão da obra.
             </p>
           </blockquote>
           <figcaption>
             <span class="manifesto-mark">§</span>
-            <span>3º L · Edificações noturno · 2026</span>
+            <span>Relatório técnico · conclusão · 3º L · 2026</span>
           </figcaption>
         </figure>
         <div class="section-head">
@@ -408,7 +429,7 @@
           <div class="spec"><strong>80-90 cm</strong><span>largura da churrasqueira</span></div>
           <div class="spec"><strong>60 cm</strong><span>profundidade do braseiro</span></div>
           <div class="spec"><strong>90 cm</strong><span>altura da grelha e bancadas</span></div>
-          <div class="spec"><strong>2,70 m</strong><span>altura total com chaminé</span></div>
+          <div class="spec"><strong>3,15 m</strong><span>altura total com chaminé</span></div>
         </div>
 
         <h3 class="section-h3" id="tec-fund">Quantitativos da fundação (radier)</h3>
@@ -557,7 +578,7 @@
             <g font-family="var(--mono)" font-size="10" fill="var(--ink)">
               <line x1="470" y1="90" x2="580" y2="70" stroke="var(--ink)" stroke-width="0.6"/>
               <circle cx="580" cy="70" r="2" fill="var(--accent)"/>
-              <text x="586" y="74">Chaminé · 2,70 m</text>
+              <text x="586" y="74">Chaminé · 3,15 m</text>
 
               <line x1="440" y1="250" x2="600" y2="230" stroke="var(--ink)" stroke-width="0.6"/>
               <circle cx="600" cy="230" r="2" fill="var(--accent)"/>
@@ -623,7 +644,7 @@
             </g>
 
             <!-- churrasqueira em alvenaria -->
-            <g data-hot="churrasqueira" tabindex="0" role="button" aria-label="Churrasqueira: alvenaria refratária, 0,80 x 0,60 m em planta, chaminé 2,70 m de altura">
+            <g data-hot="churrasqueira" tabindex="0" role="button" aria-label="Churrasqueira: alvenaria refratária, 0,80 x 0,60 m em planta, chaminé 3,15 m de altura">
               <rect x="410" y="120" width="100" height="80" fill="url(#hatch)" stroke="var(--accent)" stroke-width="1.5"/>
               <rect x="420" y="130" width="80" height="45" fill="var(--paper)" stroke="var(--accent)" stroke-width="0.8"/>
               <text x="452" y="215" class="plan-lbl-el" fill="var(--accent-dark)">Churrasqueira</text>
@@ -729,7 +750,7 @@
               <line x1="595" y1="200" x2="605" y2="200"/>
               <line x1="597" y1="270" x2="603" y2="270"/>
             </g>
-            <text x="610" y="185" transform="rotate(90 610 185)" text-anchor="middle" class="plan-dim-lbl">2,70 m · altura total</text>
+            <text x="610" y="185" transform="rotate(90 610 185)" text-anchor="middle" class="plan-dim-lbl">3,15 m · altura total</text>
 
             <!-- hotspots -->
             <g class="section-hot-group">
@@ -755,7 +776,7 @@
           <aside class="plan-info section-info" aria-live="polite">
             <span class="plan-info-idx">—</span>
             <h4 class="plan-info-title">Toque em um número</h4>
-            <p class="plan-info-desc">O corte mostra a estratégia construtiva vertical: da fundação em radier ao topo da chaminé, 2,70 m no total.</p>
+            <p class="plan-info-desc">O corte mostra a estratégia construtiva vertical: da fundação em radier ao topo da chaminé, 3,15 m no total.</p>
           </aside>
         </div>
 
@@ -764,7 +785,7 @@
           Modelo 3D navegável do projeto executivo, exportado do Revit. Arraste para orbitar,
           role para aproximar. O mesmo modelo abre no topo da página.
         </p>
-        <div class="viewer3d" data-viewer3d data-model="assets/model/espaco-gourmet-pergolado.glb?v=3">
+        <div class="viewer3d" data-viewer3d data-model="assets/model/espaco-gourmet-pergolado.glb?v=5">
           <div class="viewer3d-fallback">
             <picture>
               <source srcset="assets/img/projeto/projeto-x-04.webp" type="image/webp"/>
@@ -781,19 +802,21 @@
           <strong>NBR 5626</strong> (ramal de água fria e esgoto da bancada com cuba).
         </p>
         <!--
-          TODO · INSTALAÇÕES — colocar os arquivos em assets/docs/:
-            planta-eletrica.pdf     (planta de instalações elétricas)
-            planta-hidraulica.pdf   (planta de instalações hidrossanitárias)
-          Os links abaixo se habilitam sozinhos quando os arquivos existirem (script.js).
-          Enquanto não existirem, aparecem como "em breve" e não são clicáveis.
+          Pranchas de instalações em assets/docs/. Os links seguem com
+          data-optional-file: se um arquivo sair do ar, o link vira "em breve"
+          em vez de quebrar (script.js), e o tamanho é lido do servidor.
         -->
         <div class="downloads">
-          <a class="dl" href="assets/docs/planta-eletrica.pdf" data-optional-file download>Planta elétrica <small>NBR 5410</small></a>
-          <a class="dl" href="assets/docs/planta-hidraulica.pdf" data-optional-file download>Planta hidrossanitária <small>NBR 5626</small></a>
+          <a class="dl" href="assets/docs/planta-eletrica.pdf" data-optional-file download>Planta baixa · elétrica <small>NBR 5410</small></a>
+          <a class="dl" href="assets/docs/corte-aa-eletrica.pdf" data-optional-file download>Corte A-A · elétrica <small>NBR 5410</small></a>
+          <a class="dl" href="assets/docs/planta-hidraulica.pdf" data-optional-file download>Planta baixa · hidráulica <small>NBR 5626</small></a>
+          <a class="dl" href="assets/docs/corte-aa-hidraulica.pdf" data-optional-file download>Corte A-A · hidráulica <small>NBR 5626</small></a>
         </div>
 
         <h3 class="section-h3" id="tec-docs">Documentos</h3>
         <div class="downloads">
+          <a class="dl" href="assets/docs/plantas-e-cortes.pdf" download>Plantas, cortes e fachadas <small>PDF, 4,4 MB</small></a>
+          <a class="dl" href="assets/docs/relatorio-tecnico-area-gourmet.pdf" download>Relatório técnico · área gourmet <small>PDF, 6,2 MB</small></a>
           <a class="dl" href="assets/docs/planta-fundacao.pdf" download>Planta de fundação <small>PDF, 25 KB</small></a>
           <a class="dl" href="assets/docs/cronograma-fisico.pdf" download>Cronograma físico <small>PDF, 11 KB</small></a>
           <a class="dl" href="assets/docs/levantamento-arborico.docx" download>Levantamento arbóreo <small>DOCX, 1 MB</small></a>
@@ -858,7 +881,7 @@
             <span class="mk-num">02</span>
             <div>
               <h3>Alvenaria e churrasqueira</h3>
-              <p>Montagem das paredes em papel paraná, com o volume da churrasqueira e da chaminé recortados separadamente para conferir a altura de 2,70 m em escala.</p>
+              <p>Montagem das paredes em papel paraná, com o volume da churrasqueira e da chaminé recortados separadamente para conferir a altura de 3,15 m em escala.</p>
             </div>
           </li>
           <li>
@@ -906,7 +929,7 @@
           O mesmo conjunto no modelo tridimensional, para comparar com a peça física.
           Arraste para orbitar.
         </p>
-        <div class="viewer3d" data-viewer3d data-model="assets/model/espaco-gourmet-pergolado.glb?v=3">
+        <div class="viewer3d" data-viewer3d data-model="assets/model/espaco-gourmet-pergolado.glb?v=5">
           <div class="viewer3d-fallback">
             <picture>
               <source srcset="assets/img/projeto/projeto-x-04.webp" type="image/webp"/>
@@ -1035,8 +1058,8 @@
           <span class="eyebrow">Cronograma físico</span>
           <h2>17 semanas de obra</h2>
           <p>
-            Início em 04/08, produção concluída em 20/11 e contingência isolada de 10%
-            entre 24/11 e 04/12, sem sobreposição com as tarefas. Entrega final: 04/12/2026.
+            Início em 04/08, produção concluída em 20/11 e contingência entre 24/11 e
+            04/12, 100% concluída. Entrega final: 04/12/2026.
           </p>
         </div>
         <div class="gantt-wrap">
@@ -1097,79 +1120,14 @@
               <div class="cell"><span class="bar" style="--from:14;--to:15"></span></div>
             </div>
             <div class="gantt-row">
-              <div>Contingência (10%)</div>
-              <div class="cell"><span class="bar cont" style="--from:16;--to:17"></span></div>
+              <div>Contingência (100%)</div>
+              <div class="cell"><span class="bar" style="--from:16;--to:17"></span></div>
             </div>
           </div>
         </div>
-        <!--
-          TODO · CURVA S — todos os valores nesta seção são ESTIMATIVAS derivadas dos
-          quantitativos executivos. Substituir por valores reais do orçamento fechado
-          da turma (total e executado atual). Os pontos do <path> do SVG também devem
-          ser recalculados a partir dos números finais.
-        -->
-        <h3 class="section-h3">Curva S · físico-financeiro</h3>
-        <p class="lede-inline">
-          Custo acumulado planejado (cinza) vs. executado (ferrugem) semana a semana.
-          <span class="schema-note"><span class="schema-badge">Estimativa</span> Valores derivados dos quantitativos executivos — <strong>R$ 12.480,00</strong> previstos, <strong>R$ 2.180,00</strong> executados (17,5%). Substituir pelos números reais quando o orçamento fechar.</span>
-        </p>
-        <div class="curveS-wrap">
-          <svg class="curveS" viewBox="0 0 800 320" role="img" aria-label="Curva S do físico-financeiro do TCC">
-            <defs>
-              <linearGradient id="curveFill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0" stop-color="var(--accent)" stop-opacity="0.22"/>
-                <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
-              </linearGradient>
-            </defs>
-            <!-- grid horizontal -->
-            <g stroke="var(--line)" stroke-width="0.6">
-              <line x1="60" y1="40"  x2="780" y2="40"/>
-              <line x1="60" y1="100" x2="780" y2="100"/>
-              <line x1="60" y1="160" x2="780" y2="160"/>
-              <line x1="60" y1="220" x2="780" y2="220"/>
-              <line x1="60" y1="280" x2="780" y2="280"/>
-            </g>
-            <!-- eixo Y (valor) -->
-            <g font-family="var(--mono)" font-size="9" fill="var(--ink-3)" text-anchor="end">
-              <text x="54" y="44">R$ 12,5k</text>
-              <text x="54" y="104">R$ 9,4k</text>
-              <text x="54" y="164">R$ 6,2k</text>
-              <text x="54" y="224">R$ 3,1k</text>
-              <text x="54" y="284">R$ 0</text>
-            </g>
-            <!-- eixo X (semanas) -->
-            <g font-family="var(--mono)" font-size="9" fill="var(--ink-3)" text-anchor="middle">
-              <text x="60"  y="302">S1</text>
-              <text x="153" y="302">S3</text>
-              <text x="288" y="302">S6</text>
-              <text x="423" y="302">S9</text>
-              <text x="558" y="302">S12</text>
-              <text x="693" y="302">S15</text>
-              <text x="780" y="302">S17</text>
-            </g>
-            <!-- área planejada (curva S teórica) -->
-            <path d="M 60 280 L 105 275 L 150 262 L 195 240 L 240 205 L 285 165 L 330 130 L 375 100 L 420 78 L 465 62 L 510 52 L 555 48 L 600 46 L 645 44 L 690 42 L 735 41 L 780 40"
-                  fill="none" stroke="var(--line-2)" stroke-width="2" stroke-dasharray="4 3"/>
-            <!-- área real (executada até hoje ~ S3) -->
-            <path d="M 60 280 L 105 275 L 150 262 L 195 250"
-                  fill="none" stroke="var(--accent)" stroke-width="2.5"/>
-            <path d="M 60 280 L 105 275 L 150 262 L 195 250 L 195 280 Z" fill="url(#curveFill)"/>
-            <!-- ponto atual -->
-            <circle cx="195" cy="250" r="4.5" fill="var(--paper)" stroke="var(--accent)" stroke-width="2"/>
-            <text x="205" y="245" font-family="var(--mono)" font-size="9" fill="var(--accent)">S3 · R$ 2.180</text>
-            <!-- linha "hoje" -->
-            <line x1="195" y1="40" x2="195" y2="280" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
-          </svg>
-          <div class="curveS-legend">
-            <span class="cS-item"><span class="cS-sw plan"></span>Planejado (R$ 12.480)</span>
-            <span class="cS-item"><span class="cS-sw real"></span>Executado (R$ 2.180 · 17,5%)</span>
-          </div>
-        </div>
-
         <div class="gantt-legend" aria-label="Legenda do cronograma">
           <span class="gantt-legend-item"><span class="gantt-legend-swatch plan"></span> Planejado</span>
           <span class="gantt-legend-item"><span class="gantt-legend-swatch real"></span> Executado</span>
-          <span class="gantt-legend-item"><span class="gantt-legend-swatch cont"></span> Contingência</span>
         </div>
         <p class="gantt-note">
           Cada coluna é uma semana (data de segunda-feira). O preenchimento sólido acompanha o executado
@@ -1217,8 +1175,9 @@
         -->
         <h3 class="section-h3" id="diario-caderno">Caderno completo</h3>
         <p class="lede-inline">
-          Os dois documentos oficiais do trabalho, na íntegra: o diário de obra com o
-          relatório fotográfico e as assinaturas, e a monografia em formato ABNT.
+          Os documentos oficiais do trabalho, na íntegra: o diário de obra com o
+          relatório fotográfico e as assinaturas, a monografia em formato ABNT, o
+          relatório técnico da área gourmet e as plantas e cortes do projeto.
           Dá para ler aqui mesmo ou baixar.
         </p>
 
@@ -1232,6 +1191,16 @@
                   data-pdf="assets/docs/tcc-churrasqueira.pdf"
                   data-titulo="TCC · Churrasqueira (formato ABNT)">
             Monografia (ABNT)
+          </button>
+          <button type="button" role="tab" aria-selected="false"
+                  data-pdf="assets/docs/relatorio-tecnico-area-gourmet.pdf"
+                  data-titulo="Relatório técnico · Área gourmet">
+            Relatório técnico
+          </button>
+          <button type="button" role="tab" aria-selected="false"
+                  data-pdf="assets/docs/plantas-e-cortes.pdf"
+                  data-titulo="Projeto · Plantas, cortes e fachadas">
+            Plantas e cortes
           </button>
         </div>
 
@@ -1647,16 +1616,16 @@
 
         <div class="tab-panel" id="p-videos">
           <div class="video-grid">
-                        <video src="assets/video/obra-video-01.mp4" controls preload="none" title="Registro da obra 1"></video>
-            <video src="assets/video/obra-video-02.mp4" controls preload="none" title="Registro da obra 2"></video>
-            <video src="assets/video/obra-video-03.mp4" controls preload="none" title="Registro da obra 3"></video>
-            <video src="assets/video/obra-video-04.mp4" controls preload="none" title="Registro da obra 4"></video>
-            <video src="assets/video/obra-video-05.mp4" controls preload="none" title="Registro da obra 5"></video>
-            <video src="assets/video/obra-video-06.mp4" controls preload="none" title="Registro da obra 6"></video>
-            <video src="assets/video/obra-video-07.mp4" controls preload="none" title="Registro da obra 7"></video>
-            <video src="assets/video/projeto-video-01.mp4" controls preload="none" title="Passeio virtual pelo projeto 1"></video>
-            <video src="assets/video/projeto-video-02.mp4" controls preload="none" title="Passeio virtual pelo projeto 2"></video>
-            <video src="assets/video/projeto-video-03.mp4" controls preload="none" title="Passeio virtual pelo projeto 3"></video>
+                        <video src="assets/video/obra-video-01.mp4" poster="assets/video/obra-video-01.jpg" controls playsinline preload="none" title="Registro da obra 1"></video>
+            <video src="assets/video/obra-video-02.mp4" poster="assets/video/obra-video-02.jpg" controls playsinline preload="none" title="Registro da obra 2"></video>
+            <video src="assets/video/obra-video-03.mp4" poster="assets/video/obra-video-03.jpg" controls playsinline preload="none" title="Registro da obra 3"></video>
+            <video src="assets/video/obra-video-04.mp4" poster="assets/video/obra-video-04.jpg" controls playsinline preload="none" title="Registro da obra 4"></video>
+            <video src="assets/video/obra-video-05.mp4" poster="assets/video/obra-video-05.jpg" controls playsinline preload="none" title="Registro da obra 5"></video>
+            <video src="assets/video/obra-video-06.mp4" poster="assets/video/obra-video-06.jpg" controls playsinline preload="none" title="Registro da obra 6"></video>
+            <video src="assets/video/obra-video-07.mp4" poster="assets/video/obra-video-07.jpg" controls playsinline preload="none" title="Registro da obra 7"></video>
+            <video src="assets/video/projeto-video-01.mp4" poster="assets/video/projeto-video-01.jpg" controls playsinline preload="none" title="Passeio virtual pelo projeto 1"></video>
+            <video src="assets/video/projeto-video-02.mp4" poster="assets/video/projeto-video-02.jpg" controls playsinline preload="none" title="Passeio virtual pelo projeto 2"></video>
+            <video src="assets/video/projeto-video-03.mp4" poster="assets/video/projeto-video-03.jpg" controls playsinline preload="none" title="Passeio virtual pelo projeto 3"></video>
           </div>
         </div>
       </div>
@@ -1700,7 +1669,7 @@
           </article>
           <article class="frente">
             <h3>Pintura e acabamento</h3>
-            <p>Cesar · Emerson Luis Gonçalves · Nathan Fabio Rodrigues</p>
+            <p>Cesar Daniel Martins · Emerson Luis Gonçalves · Nathan Fabio Rodrigues</p>
           </article>
           <article class="frente">
             <h3>Segurança do trabalho</h3>
@@ -1731,7 +1700,7 @@
         <!-- Visão por pessoa -->
         <h3 class="section-h3">Responsabilidades por integrante</h3>
         <ul class="equipe" role="list">
-          <li class="pessoa">
+          <li class="pessoa pessoa-destaque">
             <span class="pessoa-ini" aria-hidden="true">AC</span>
             <div class="pessoa-corpo">
               <h4>Ana Cristina Fernandes Pereira</h4>
@@ -1742,6 +1711,7 @@
                 <li>Banners e material de divulgação</li>
                 <li>Responsável técnica pelo paisagismo do entorno</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://www.instagram.com/aananaobra/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1755,12 +1725,13 @@
             </div>
           </li>
           <li class="pessoa">
-            <span class="pessoa-ini" aria-hidden="true">CE</span>
+            <span class="pessoa-ini" aria-hidden="true">CM</span>
             <div class="pessoa-corpo">
-              <h4>Cesar</h4>
+              <h4>Cesar Daniel Martins</h4>
               <ul role="list">
                 <li>Responsável técnico por pintura e acabamento</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://www.instagram.com/d.martins._/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1770,6 +1741,7 @@
               <ul role="list">
                 <li>Responsável técnico por pintura e acabamento</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511988983129" target="_blank" rel="noopener">WhatsApp ↗</a> <a href="https://www.instagram.com/egestambiental/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1781,6 +1753,7 @@
                 <li>Banners e material de divulgação</li>
                 <li>Registros (fotos e mídias)</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://www.instagram.com/hadassafrancini/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1791,6 +1764,7 @@
                 <li>Responsável técnica pelo mapa de cotação</li>
                 <li>Almoxarifado</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511969098910" target="_blank" rel="noopener">WhatsApp ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1813,6 +1787,7 @@
                 <li>Banners e material de divulgação</li>
                 <li>Registros (fotos e mídias)</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://www.instagram.com/jenifer.abigail.silva/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1823,6 +1798,7 @@
                 <li>Projeto complementar hidráulico</li>
                 <li>Projeto complementar elétrico</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511911052209" target="_blank" rel="noopener">WhatsApp ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1835,6 +1811,7 @@
                 <li>Responsável técnico da hidráulica</li>
                 <li>Responsável técnico pela construção da churrasqueira</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511944866271" target="_blank" rel="noopener">WhatsApp ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1854,6 +1831,7 @@
                 <li>Responsável técnico da alvenaria</li>
                 <li>Responsável técnico da elétrica</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511915761853" target="_blank" rel="noopener">WhatsApp ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1863,6 +1841,7 @@
               <ul role="list">
                 <li>Responsável técnica pelo paisagismo do entorno</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511911738490" target="_blank" rel="noopener">WhatsApp ↗</a> <a href="https://www.instagram.com/ferreirasoniiaa/" target="_blank" rel="noopener">Instagram ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1875,6 +1854,7 @@
                 <li>Responsável técnico da hidráulica</li>
                 <li>Responsável técnico pela construção da churrasqueira</li>
               </ul>
+              <p class="pessoa-contato"><a href="https://wa.me/5511989459796" target="_blank" rel="noopener">WhatsApp ↗</a></p>
             </div>
           </li>
           <li class="pessoa">
@@ -1917,6 +1897,8 @@
           <span class="orientacao-lbl">Orientação</span>
           <strong>Prof. Radian Vega</strong>
           <span class="orientacao-fn">Planejamento de TCC</span>
+          <strong>Prof. Marcus Trippe</strong>
+          <strong>Prof. Neide Araújo</strong>
         </div>
       </div>
     </section>
@@ -2000,8 +1982,6 @@
         <span>© <span id="yr"></span> TCC Edificações · ETEC Vasco Antônio Venchiarutti</span>
         <span class="foot-note">Espaço de convivência com churrasqueira. Integração escolar e interdisciplinar.</span>
         <div class="foot-share" role="group" aria-label="Compartilhar">
-          <a class="share" href="https://api.whatsapp.com/send?text=Espa%C3%A7o%20de%20conviv%C3%AAncia%20%C2%B7%20TCC%20Edifica%C3%A7%C3%B5es%20ETEC%20Jundia%C3%AD%202026" target="_blank" rel="noopener" data-share="wa">WhatsApp ↗</a>
-          <a class="share" href="mailto:?subject=Espa%C3%A7o%20de%20conviv%C3%AAncia%20%E2%80%94%20TCC%20Edifica%C3%A7%C3%B5es%202026&body=Confira%20o%20projeto%3A%20" data-share="mail">Email ↗</a>
           <button class="share" type="button" data-share="copy" aria-label="Copiar link">Copiar link</button>
         </div>
       </div>
@@ -2034,6 +2014,6 @@
     <p class="lb-caption"></p>
   </div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=4"></script>
 </body>
 </html>

@@ -2335,6 +2335,38 @@ abbr[title] {
 }
 .video-grid video:hover { border-color: var(--accent); box-shadow: 0 12px 26px -18px rgba(126, 49, 21, .32); }
 
+/* vídeos em destaque (verticais, 9:16) */
+.videos-destaque {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+  justify-content: center;
+  gap: clamp(20px, 4vw, 56px);
+}
+.videos-destaque figure { margin: 0; }
+.videos-destaque video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 478 / 850;
+  object-fit: cover;
+  background: #141210;
+  border: 1px solid var(--line-2);
+  box-shadow: 0 24px 48px -28px rgba(20, 18, 16, .45);
+  transition: border-color var(--dur) var(--ease);
+}
+.videos-destaque video:hover { border-color: var(--accent); }
+.videos-destaque figcaption {
+  margin-top: 12px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+.videos-destaque figcaption span { color: var(--accent); margin-right: 8px; }
+@media (max-width: 560px) {
+  .videos-destaque { grid-template-columns: minmax(0, 320px); }
+}
+
 /* downloads */
 .downloads {
   display: flex;
@@ -2458,6 +2490,22 @@ abbr[title] {
   letter-spacing: -.01em;
   line-height: 1.25;
 }
+/* integrantes com contato: nome e iniciais em azul (a Ana Cristina segue no acento) */
+.pessoa:has(.pessoa-contato):not(.pessoa-destaque) .pessoa-corpo h4 { color: #2f5d8a; }
+.pessoa:has(.pessoa-contato):not(.pessoa-destaque) .pessoa-ini,
+.section.alt .pessoa:has(.pessoa-contato):not(.pessoa-destaque) .pessoa-ini {
+  background: #2f5d8a;
+  border-color: #2f5d8a;
+  color: #fff;
+}
+/* destaque de um integrante: nome e iniciais na cor de acento */
+.pessoa-destaque .pessoa-corpo h4 { color: var(--accent); }
+.pessoa-destaque .pessoa-ini,
+.section.alt .pessoa-destaque .pessoa-ini {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
 .pessoa-corpo ul {
   list-style: none;
   padding: 0;
@@ -2471,6 +2519,22 @@ abbr[title] {
   line-height: 1.55;
 }
 .pessoa-corpo li + li { margin-top: 3px; }
+.pessoa-contato { display: flex; gap: 14px; margin: 10px 0 0; }
+.pessoa-contato a {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-2);
+  padding-bottom: 1px;
+}
+/* cada rede na sua cor (tons escurecidos para manter contraste no papel) */
+.pessoa-contato a[href*="wa.me"] { color: #00894a; border-color: rgba(0, 137, 74, .55); font-weight: 600; }
+.pessoa-contato a[href*="instagram.com"] { color: #d81b60; border-color: rgba(216, 27, 96, .55); font-weight: 600; }
+.pessoa-contato a:hover,
+.pessoa-contato a:focus-visible { border-color: currentColor; }
 .pessoa-corpo li::before {
   content: '';
   position: absolute;
@@ -2547,6 +2611,9 @@ abbr[title] {
   letter-spacing: -.01em;
 }
 .orientacao-fn { color: var(--ink-2); font-size: 13.5px; }
+/* cada orientador depois do primeiro ganha um fio de separação */
+.orientacao-fn + strong,
+.orientacao strong + strong { padding-left: 14px; border-left: 1px solid var(--line-2); }
 
 @media (max-width: 820px) {
   .equipe { grid-template-columns: 1fr; }

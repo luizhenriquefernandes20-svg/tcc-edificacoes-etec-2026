@@ -11,6 +11,7 @@ Scripts opcionais em Node/Bash. Não afetam o site em runtime — geram assets.
 | `gen-instagram-carousel.mjs` | Gera 8 slides 1080×1350 pra Instagram carousel em `assets/social/ig-carousel/`. | `npm i --no-save sharp` |
 | `timelapse.sh` | Junta vídeos da obra em `assets/video/obra-timelapse.mp4` (8× speed). | `ffmpeg` no PATH |
 | `stl_para_glb.py` | Junta os STL exportados do AutoCAD num `.glb` com material por camada. | `python` |
+| `ajustes_maquete.py` | Corrige no `.glb` as peças que o export do Revit deixa fora do lugar, acrescenta acabamentos (azulejo, granito, grelha) e define as cores. Roda uma vez por modelo gerado. | `python` |
 | `dwg_para_glb.py` | Caminho antigo, direto do DXF. Só monta faces planas — deixa peça curva de fora. | `pip install ezdxf` |
 
 ## Fluxo típico após novas fotos da obra
@@ -51,7 +52,18 @@ preserva o material, porque o STL sozinho não carrega cor.
    python tools/stl_para_glb.py C:/cadtmp/stl assets/model/espaco-gourmet-pergolado.glb
    ```
 
-4. Trocar o `?v=` das três referências ao modelo no `index.html`. Sem isso a
+4. Aplicar os ajustes de posição e acabamento:
+
+   ```bash
+   python tools/ajustes_maquete.py assets/model/espaco-gourmet-pergolado.glb
+   ```
+
+   O export do Revit deixa bancadas do fundo, churrasqueira, cuba, pilares
+   roliços, banquetas e pendentes fora do lugar. Os deslocamentos, cada um com a
+   sua justificativa, estão no cabeçalho do script. O arquivo fica marcado e uma
+   segunda passada é recusada.
+
+5. Trocar o `?v=` das três referências ao modelo no `index.html`. Sem isso a
    correção não chega a quem já visitou o site, porque `/assets/model/` é servido
    com cache de um ano.
 

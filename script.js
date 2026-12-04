@@ -177,7 +177,7 @@ if (spySections.length && spyLinks.size && 'IntersectionObserver' in window) {
     pergolado: { idx: '00', title: 'Pergolado de eucalipto roliço', desc: 'Estrutura em eucalipto tratado, com trepadeiras (bougainvillea) para sombreamento vivo. Vãos de 40 cm entre vigas.' },
     cobertura: { idx: '00', title: 'Área coberta · 2,80 × 2,00 m', desc: 'Telha metálica leve sobre estrutura complementar ao pergolado, protegendo a zona da bancada e churrasqueira.' },
     bancada:   { idx: '01', title: 'Bancada com cuba', desc: 'Bancada em granito, altura 90 cm, 2,40 × 0,60 m. Cuba de inox embutida com sifão aparente e ponto de esgoto conforme NBR 5626.' },
-    churrasqueira: { idx: '02', title: 'Churrasqueira em alvenaria refratária', desc: 'Corpo de 0,80 × 0,60 m em planta, tijolo e argamassa refratários. Braseiro a 60 cm de profundidade; grelha a 90 cm; chaminé de 2,70 m no total conforme NBR 14518.' },
+    churrasqueira: { idx: '02', title: 'Churrasqueira em alvenaria refratária', desc: 'Corpo de 0,80 × 0,60 m em planta, tijolo e argamassa refratários. Braseiro a 60 cm de profundidade; grelha a 90 cm; chaminé de 3,15 m no total conforme NBR 14518.' },
     mesas:     { idx: '03', title: 'Área de mesas · até 24 pessoas', desc: 'Quatro mesas circulares (Ø 1,20 m) sob o pergolado, com banquetas móveis. Layout permite reorganizar em U para uso pedagógico.' },
     acesso:    { idx: '04', title: 'Acesso · vão livre 1,20 m', desc: 'Sem desnível, atendendo NBR 9050 (acessibilidade). Piso cerâmico antiderrapante, cor firme para orientação de baixa visão.' },
     // corte
@@ -1037,8 +1037,11 @@ document.querySelectorAll('[data-viewer3d]').forEach(async el => {
   mv.setAttribute('camera-controls', '');
   mv.setAttribute('touch-action', 'pan-y');
   mv.setAttribute('auto-rotate', '');
-  mv.setAttribute('exposure', '.9');
-  mv.setAttribute('shadow-intensity', '.6');
+  // mesma luz da maquete do hero, para as cores baterem entre os viewers
+  mv.setAttribute('exposure', '1.05');
+  mv.setAttribute('environment-image', 'neutral');
+  mv.setAttribute('shadow-intensity', '0.9');
+  mv.setAttribute('shadow-softness', '0.8');
   mv.setAttribute('interaction-prompt', 'none');
   mv.setAttribute('alt', 'Modelo 3D do espaço de convivência');
   el.appendChild(mv);

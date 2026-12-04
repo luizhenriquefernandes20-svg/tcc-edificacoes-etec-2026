@@ -23,8 +23,12 @@ Mesma lógica: `maquete-video-01.mp4`, `-02.mp4`…
 ### Documentos do TCC → `assets/docs/`
 Já publicados e visíveis no fim da seção Diário, em abas:
 
-- `diario-de-obra.pdf` — diário com relatório fotográfico (6,2 MB)
-- `tcc-churrasqueira.pdf` — monografia em formato ABNT (550 KB)
+- `diario-de-obra.pdf` — diário com relatório fotográfico (95 págs., 12 MB)
+- `tcc-churrasqueira.pdf` — monografia em formato ABNT (122 págs., 20 MB)
+- `relatorio-tecnico-area-gourmet.pdf` — relatório técnico (41 págs., 6,2 MB)
+- `plantas-e-cortes.pdf` — plantas, cortes e fachadas (10 págs., 4,4 MB)
+
+Versões de 04/12/2026.
 
 Quando uma versão nova sair, é só substituir o arquivo mantendo o nome — o
 tamanho exibido no site se atualiza sozinho. Para acrescentar outro documento,
@@ -40,7 +44,9 @@ no `diario.json` da semana correspondente.
 
 ## Precisam ser preenchidos antes do deploy final
 
-### 1. Nome completo do integrante "Cesar" (crítico)
+### 1. ~~Nome completo do integrante "Cesar"~~ — resolvido em 04/12/2026
+Nome tirado da monografia: **Cesar Daniel Martins** (iniciais CM).
+
 No documento assinado só consta o primeiro nome (a assinatura parece "Martins").
 Confirmar o nome completo e corrigir em três lugares do `index.html`:
 o `<h4>` dentro de `.pessoa`, a frente "Pintura e acabamento" em `.frentes`,
@@ -53,7 +59,12 @@ conferir nome por nome antes da banca — principalmente grafias como
 "Jenifer Abigail", "Hadassa Francini", "Ivaneide Pereira Sobreira" e
 "Pedrito de Jesus Santos".
 
-### 3. Conferir as medidas do texto contra o modelo do Revit (importante)
+### 3. ~~Medidas~~ — resolvido em 04/12/2026
+Atualização 04/12/2026: a monografia e o relatório técnico definem o espaço como
+4,12 × 3,20 m = 13,18 m², então essa medida fica como está. A altura da chaminé
+não aparece em nenhum PDF; a turma confirmou **3,15 m** (valor do Revit), já aplicado no site.
+
+Texto original da pendência:
 O modelo 3D agora é o do projeto executivo, e duas medidas do texto não batem com ele:
 
 - A página diz **4,12 × 3,20 m** como "dimensões do espaço em planta". No Revit isso é
@@ -64,18 +75,19 @@ O modelo 3D agora é o do projeto executivo, e duas medidas do texto não batem 
 
 Conferir com o projeto impresso qual valor vale antes da banca.
 
-### 4. Plantas de instalações prediais (importante)
-A seção "Instalações prediais" (`#tec-instalacoes`) já existe com os dois botões de download,
-mas os arquivos ainda não foram publicados. Colocar em `assets/docs/`:
+### 4. ~~Plantas de instalações prediais~~ — resolvido em 04/12/2026
+Publicadas em `assets/docs/`: `planta-eletrica.pdf`, `corte-aa-eletrica.pdf`,
+`planta-hidraulica.pdf`, `corte-aa-hidraulica.pdf`. Aparecem em `#tec-instalacoes`
+e na página da banca.
 
-- `planta-eletrica.pdf` — planta de instalações elétricas (NBR 5410)
-- `planta-hidraulica.pdf` — planta de instalações hidrossanitárias (NBR 5626)
+### 5. ~~Valores reais da Curva S~~ — resolvido em 04/12/2026
+A Curva S (que mostrava R$ 2.180 · 17,5% como estimativa) foi removida do
+cronograma. Na banca, o card de orçamento passou a mostrar o total da CPU,
+R$ 24.069,19, tirado do relatório técnico (materiais previstos R$ 8.377,71;
+gasto estimado ≈ R$ 3.500,00). Se quiser a curva de volta, os dados reais estão
+na Tabela 4 do relatório técnico.
 
-Os links **se habilitam sozinhos** assim que os arquivos existirem — o `script.js` faz um
-`HEAD` em cada um e, se responder 200, remove o estado "em breve" e ainda preenche o tamanho
-do arquivo automaticamente. Não precisa editar HTML.
-
-### 5. Valores reais da Curva S (importante)
+Texto original:
 Em `index.html`, seção `#cronograma`, subtítulo "Curva S · físico-financeiro":
 - **Total previsto**: `R$ 12.480,00` (estimativa) — trocar pelo orçamento real
 - **Executado atual**: `R$ 2.180 · 17,5%` (estimativa) — trocar pelo real
@@ -116,3 +128,14 @@ com a própria voz antes da apresentação.
   deduzidos do que as fotos mostram, não de registro escrito pela turma
 - **Etapas da maquete** (`#maquete`) — escala, base, materiais e o texto das quatro
   etapas são uma reconstrução plausível, não dados conferidos
+
+## Conferir com a turma (achados de 04/12/2026)
+
+- **Orientação**: os documentos grafam "Marcus Rodolpho de Lacerda Trippe"; o site
+  usa "Prof. Marcus Trippe". "Prof. Neide Araújo" (no diário, "Risoneide Araujo
+  Sousa") fica como Neide — confirmado pela turma.
+- **16 ou 17 alunos?** O relatório técnico fala em "17 alunos" (arrecadação de
+  17 × R$ 100,00); o site lista 16 integrantes.
+- **Manifesto** em `#projeto`: agora é trecho literal da conclusão do relatório
+  técnico. Se a turma quiser um texto próprio, trocar ali.
+- **Telefones públicos**: os integrantes autorizaram a publicação (confirmado em 04/12/2026).
